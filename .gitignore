@@ -1,0 +1,10 @@
+.env
+data/jobs/*.json
+data/product-sheets/*
+data/continuation/*
+data/final-videos/*
+!data/jobs/.gitkeep
+!data/product-sheets/.gitkeep
+!data/continuation/.gitkeep
+!data/final-videos/.gitkeep
+
